@@ -1,0 +1,3 @@
+John Smith | W1ABC/Denver
+Jane Doe | K2XYZ/Boulder
+Bob Johnson | N3QRS/Colorado Springs
